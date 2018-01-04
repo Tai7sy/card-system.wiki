@@ -21,6 +21,8 @@ git clone https://github.com/Tai7sy/card-system.git
 cd card-system
 chmod -R 777 storage/
 chmod -R 777 bootstrap/cache/
+chmod -R 777 app/Library/Pay/Aliqr/f2fpay/log/ #如果使用了支付宝当面付
+chmod -R 777 app/Library/Pay/Wechat/logs/ #如果使用了微信支付
 ```
 ## 修改配置文件
 ```
@@ -51,3 +53,11 @@ MAIL_SEND=false
 点击刚才添加的网站 - 设置 - 网站目录<br>
 关闭"防跨站攻击" 并 修改运行目录为/public
 重启php, 网站正常访问
+
+## Nginx说明
+Nginx需要手动配置重写规则(伪静态)
+```
+location / {
+    try_files $uri $uri/ /index.php?$query_string;
+}
+```
