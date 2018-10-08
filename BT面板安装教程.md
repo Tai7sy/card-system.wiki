@@ -61,3 +61,6 @@ location / {
     try_files $uri $uri/ /index.php?$query_string;
 }
 ```
+
+## 后台
+默认账号密码 admin/admin, 请及时修改
