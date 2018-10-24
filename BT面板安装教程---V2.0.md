@@ -58,16 +58,21 @@ php artisan migrate:fresh --seed
 
 重启php, 网站正常访问
 
-## Nginx说明
-Nginx需要手动配置重写规则(伪静态)
+注意: 若为Nginx, 请在这一步手动点击伪静态, 配置规则, 参考如下: 
 ```
 location / {
     try_files $uri $uri/ /index.php?$query_string;
 }
 ```
 
-## 后台
+## 后台设置
 默认账号密码 admin@qq.com/123456, 请及时修改
+
+进入后台
+
+网站设置 - 常规, 填写 `网站地址` 与 `网站API地址`, 保存配置
+
+网站安装完毕, 可以开始使用了~
 
 ## 忘记密码后重置
 ```
