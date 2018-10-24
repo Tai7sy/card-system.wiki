@@ -8,6 +8,8 @@
 ## 安装LAMP / LNMP
 推荐 PHP7.2 + MySQL5.7
 
+[PHP 5.6.x即将停止安全支持](https://www.secrss.com/articles/5703)
+
 ## 面板新建网站
 进入面板, 网站, 新建
 
