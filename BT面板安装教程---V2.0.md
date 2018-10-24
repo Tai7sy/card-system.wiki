@@ -1,5 +1,5 @@
 
- - 环境为 CentOS7.2
+ - 教程环境为 CentOS7.2
 
 ***
 ## 安装BT面板
@@ -8,11 +8,14 @@
 推荐 PHP7.2 + MySQL5.7
 
 ## 面板新建网站
-进入面板, 网站, 新建<br>
-域名: demo.fakala.xyz (改成你的)<br>
+进入面板, 网站, 新建
+
+域名: demo.fakala.xyz (改成你的)
+
 数据库: MySQL<br>
  - 用户名: demo_fakala_xyz  (随意设置)
  - 密码: cdMkBaR5Warkkkwm  (随意设置)
+
 PHP版本: PHP-72
 
 ## 下载网站源码
@@ -30,7 +33,8 @@ cd /www/wwwroot/demo.fakala.xyz  #进入网站目录
 php -r "copy('.env.example', '.env');"
 php artisan key:generate
 ```
-进入面板, 文件, 网站目录, 找到 .env, 进行编辑 (或者 vim 直接编辑:)<br>
+进入面板, 文件, 网站目录, 找到 .env, 进行编辑 (或者 vim 直接编辑:)
+
 此处请修改数据库配置文件
 ```
 DB_HOST=127.0.0.1
@@ -45,9 +49,12 @@ php artisan migrate --seed
 ```
 
 ## 面板网站设置
-进入面板, 网站, 设置, 网站目录<br>
-关闭`防跨站攻击(open_basedir)`, 并设置运行目录为`/public`<br>
-点击保存<br>
+进入面板, 网站, 设置, 网站目录
+
+关闭`防跨站攻击(open_basedir)`, 并设置运行目录为`/public`
+
+点击保存
+
 重启php, 网站正常访问
 
 ## Nginx说明
