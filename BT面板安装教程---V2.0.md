@@ -47,6 +47,7 @@ DB_PASSWORD=cdMkBaR5Warkkkwm
 ```
 cd /www/wwwroot/demo.fakala.xyz  #进入网站目录
 php artisan migrate:fresh --seed
+php artisan cache:clear
 ```
 
 ## 面板网站设置
