@@ -25,7 +25,7 @@ curl -o card_release.tar.gz xxxx && tar -zxf card_release.tar.gz && \cp -rf card
 chmod -R 777 storage/
 chmod -R 777 bootstrap/cache/
 chmod -R 777 app/Library/Pay/Aliqr/f2fpay/log/ #如果使用了支付宝当面付
-chmod -R 777 app/Library/Pay/Wechat/logs/ #如果使用了微信支付
+chmod -R 777 app/Library/Pay/WeChat/logs/ #如果使用了微信支付
 ```
 ## 修改配置文件
 ```
@@ -46,7 +46,7 @@ DB_PASSWORD=cdMkBaR5Warkkkwm
 构建数据库
 ```
 cd /www/wwwroot/demo.fakala.xyz  #进入网站目录
-php artisan migrate --seed
+php artisan migrate:fresh --seed
 ```
 
 ## 面板网站设置
