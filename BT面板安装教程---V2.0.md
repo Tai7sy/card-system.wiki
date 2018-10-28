@@ -6,7 +6,7 @@
 ## 安装BT面板
 `yum install -y wget && wget -O install.sh http://download.bt.cn/install/install.sh && sh install.sh`
 ## 安装LAMP / LNMP
-推荐 PHP7.2(最低要求7.1.3) + MySQL5.7
+推荐 PHP7.2(最低要求7.0.0) + MySQL5.7
 
 [PHP 5.6.x即将停止安全支持](https://www.secrss.com/articles/5703)
 
