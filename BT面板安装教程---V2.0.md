@@ -1,6 +1,6 @@
 
  - 教程环境为 CentOS7.2
- - V2.0 代码重构, 与旧版本不兼容, 需要重新安装
+ - V2.X 代码重构, 与旧版本不兼容, 需要重新安装
 
 ***
 ## 安装BT面板
@@ -24,7 +24,7 @@ PHP版本: PHP-72
 ## 下载网站源码
 ```
 cd /www/wwwroot/demo.fakala.xyz  #进入网站目录
-curl -L -o card_release.tar.gz https://github.com/Tai7sy/card-system/releases/download/2.1/card_release.tar.gz && tar -zxf card_release.tar.gz && \cp -rf card_system_free_dist/. . && rm -rf card_system_free_dist card_release.tar.gz
+curl -L -o card_release.tar.gz https://github.com/Tai7sy/card-system/releases/download/2.2/card_release.tar.gz && tar -zxf card_release.tar.gz && \cp -rf card_system_free_dist/. . && rm -rf card_system_free_dist card_release.tar.gz
 chmod -R 777 storage/
 chmod -R 777 bootstrap/cache/
 chmod -R 777 app/Library/Pay/Aliqr/f2fpay/log/ #如果使用了支付宝当面付
