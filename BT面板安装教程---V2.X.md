@@ -13,18 +13,19 @@
 ## 面板新建网站
 进入面板, 网站, 新建
 
-域名: demo.fakala.xyz (改成你的)
+域名: demo.anfaka.com (改成你的)
 
 数据库: MySQL<br>
- - 用户名: demo_fakala_xyz  (随意设置)
+ - 名称: demo_db  (随意设置)
+ - 用户名: demo_user  (随意设置)
  - 密码: cdMkBaR5Warkkkwm  (随意设置)
 
 PHP版本: PHP-72
 
 ## 下载网站源码
 ```
-cd /www/wwwroot/demo.fakala.xyz  #进入网站目录
-curl -L -o card_release.tar.gz https://github.com/Tai7sy/card-system/releases/download/2.5/card_release.tar.gz && tar -zxf card_release.tar.gz && \cp -rf card_system_free_dist/. . && rm -rf card_system_free_dist card_release.tar.gz
+cd /www/wwwroot/demo.anfaka.com  #进入网站目录
+curl -L -o card_release.tar.gz https://github.com/Tai7sy/card-system/releases/download/2.6/card_release.tar.gz && tar -zxf card_release.tar.gz && \cp -rf card_system_free_dist/. . && rm -rf card_system_free_dist card_release.tar.gz
 chmod -R 777 storage/
 chmod -R 777 bootstrap/cache/
 chmod -R 777 app/Library/Pay/Aliqr/f2fpay/log/ #如果使用了支付宝当面付
@@ -32,7 +33,7 @@ chmod -R 777 app/Library/Pay/WeChat/logs/ #如果使用了微信支付
 ```
 ## 修改配置文件
 ```
-cd /www/wwwroot/demo.fakala.xyz  #进入网站目录
+cd /www/wwwroot/demo.anfaka.com  #进入网站目录
 php -r "copy('.env.example', '.env');"
 php artisan key:generate
 ```
@@ -42,13 +43,13 @@ php artisan key:generate
 ```
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=demo_fakala_xyz
-DB_USERNAME=demo_fakala_xyz
+DB_DATABASE=demo_db
+DB_USERNAME=demo_user
 DB_PASSWORD=cdMkBaR5Warkkkwm
 ```
 构建数据库
 ```
-cd /www/wwwroot/demo.fakala.xyz  #进入网站目录
+cd /www/wwwroot/demo.anfaka.com  #进入网站目录
 php artisan migrate:fresh --seed
 php artisan cache:clear
 ```
@@ -82,6 +83,6 @@ location / {
 
 ## 忘记密码后重置
 ```
-cd /www/wwwroot/demo.fakala.xyz  #进入网站目录
+cd /www/wwwroot/demo.anfaka.com  #进入网站目录
 php artisan reset:password admin@qq.com 123456
 ```
