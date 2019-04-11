@@ -50,7 +50,7 @@ DB_PASSWORD=cdMkBaR5Warkkkwm
 构建数据库
 ```
 cd /www/wwwroot/demo.anfaka.com  #进入网站目录
-php artisan migrate:fresh --seed
+php artisan migrate --seed
 php artisan cache:clear
 ```
 
