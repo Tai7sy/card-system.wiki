@@ -35,7 +35,6 @@ chmod -R 777 app/Library/Pay/WeChat/logs/ #如果使用了微信支付
 ```
 cd /www/wwwroot/demo.anfaka.com  #进入网站目录
 php -r "copy('.env.example', '.env');"
-php artisan key:generate
 ```
 进入面板, 文件, 网站目录, 找到 .env, 进行编辑 (或者 vim 直接编辑:)
 
@@ -50,7 +49,8 @@ DB_PASSWORD=cdMkBaR5Warkkkwm
 构建数据库
 ```
 cd /www/wwwroot/demo.anfaka.com  #进入网站目录
-php artisan migrate --seed
+php artisan key:generate
+php artisan migrate:fresh --seed
 php artisan cache:clear
 ```
 
