@@ -6,7 +6,7 @@
 ## 安装BT面板
 `yum install -y wget && wget -O install.sh http://download.bt.cn/install/install.sh && sh install.sh`
 ## 安装LAMP / LNMP
-推荐 PHP7.2(最低要求7.0.0) + MySQL5.7
+推荐 PHP7.3(最低要求7.0) + MySQL5.7(最低要求5.5)
 
 [PHP 5.6.x即将停止安全支持](https://www.secrss.com/articles/5703)
 
@@ -20,7 +20,7 @@
  - 用户名: demo_user  (随意设置)
  - 密码: cdMkBaR5Warkkkwm  (随意设置)
 
-PHP版本: PHP-72
+PHP版本: PHP-73
 
 ## 下载网站源码
 ```
@@ -51,6 +51,8 @@ php artisan key:generate
 php artisan migrate:fresh --seed
 php artisan cache:clear
 ```
+
+提示: 若这一步出现红色错误内容: `'xxx' has been disabled`, 是由于宝塔自动禁用了很多函数， 请到php设置里面启用相应的函数
 
 ## 面板网站设置
 进入面板, 网站, 设置, 网站目录
